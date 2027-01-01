@@ -11,5 +11,3 @@ Excel • SQL • Power BI • Business Analysis
 - Excel Business Performance Dashboard
 - More projects coming soon 🚀
 
-### 🔗 Connect
-[LinkedIn] • [Email]
