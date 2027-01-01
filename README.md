@@ -1,4 +1,4 @@
-# Hey-there-I-m-Vaishnavi
+# Hey there, I'm Vaishnavi
 
 **Aspiring Business Analyst | Data Analytics | Business Intelligence**
 
